@@ -1,5 +1,13 @@
 [
   {
+    "slug": "spiced-bourbon-cooler-an-easy-at-home-recipe",
+    "title": "Spiced Bourbon Cooler: An Easy At-Home Recipe",
+    "category": "Cocktail Recipe",
+    "date": "2026-12-01",
+    "excerpt": "An easy bourbon recipe with a simple method and serving tips.",
+    "minutes": 4
+  },
+  {
     "slug": "spiced-bourbon-smash-an-easy-at-home-recipe",
     "title": "Spiced Bourbon Smash: An Easy At-Home Recipe",
     "category": "Cocktail Recipe",
@@ -469,14 +477,6 @@
     "category": "Cocktail Recipe",
     "date": "2026-10-02",
     "excerpt": "An easy bourbon recipe with a simple method and serving tips.",
-    "minutes": 4
-  },
-  {
-    "slug": "classic-old-fashioned",
-    "title": "How to Make a Classic Old Fashioned",
-    "category": "Cocktail Recipe",
-    "date": "2026-09-30",
-    "excerpt": "A balanced, approachable recipe with whiskey, bitters, a touch of sweetness, and citrus.",
     "minutes": 4
   }
 ]
