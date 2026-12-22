@@ -1,5 +1,13 @@
 [
   {
+    "slug": "apple-rye-whiskey-cooler-an-easy-at-home-recipe",
+    "title": "Apple Rye Whiskey Cooler: An Easy At-Home Recipe",
+    "category": "Cocktail Recipe",
+    "date": "2026-12-22",
+    "excerpt": "An easy rye whiskey recipe with a simple method and serving tips.",
+    "minutes": 4
+  },
+  {
     "slug": "apple-rye-whiskey-smash-an-easy-at-home-recipe",
     "title": "Apple Rye Whiskey Smash: An Easy At-Home Recipe",
     "category": "Cocktail Recipe",
@@ -460,14 +468,6 @@
     "title": "Peach Bourbon Spritz: An Easy At-Home Recipe",
     "category": "Cocktail Recipe",
     "date": "2026-10-23",
-    "excerpt": "An easy bourbon recipe with a simple method and serving tips.",
-    "minutes": 4
-  },
-  {
-    "slug": "peach-bourbon-highball-an-easy-at-home-recipe",
-    "title": "Peach Bourbon Highball: An Easy At-Home Recipe",
-    "category": "Cocktail Recipe",
-    "date": "2026-10-22",
     "excerpt": "An easy bourbon recipe with a simple method and serving tips.",
     "minutes": 4
   }
